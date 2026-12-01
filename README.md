@@ -1,4 +1,4 @@
-# Hi, I'm Nick Ehouman 👋
+# Hi, I'm Nicolas Ehouman 👋
 
 ### AI & Data Analytics Specialist | Engineering | Automation | Business & Operational Intelligence
 
